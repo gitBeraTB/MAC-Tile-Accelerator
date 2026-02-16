@@ -92,7 +92,8 @@ Synthesis: Run genus -f scripts/genus_synth.tcl
 Implementation: Run innovus -files scripts/innovus_impl.tcl
 
 Authors
-Mehmet Baştürk
 
+Mehmet Baştürk
 Yusuf Berat Bölükbaş
+
 
