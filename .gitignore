@@ -1,0 +1,24 @@
+# Vivado junk
+*.jou
+*.log
+*.pb
+*.wdb
+*.str
+*.nav
+.Xil/
+xsim.dir/
+
+# Cadence junk
+*.cmd
+*.log*
+fv/
+rc_driver/
+genus.cmd*
+innovus.cmd*
+*~
+*.swp
+
+# Synthesis outputs (büyük binary dosyaları yükleme)
+*.dlib
+*.lib
+*.gds
