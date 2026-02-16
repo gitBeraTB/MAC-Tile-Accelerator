@@ -76,7 +76,7 @@ The following data represents post-synthesis and implementation analysis for the
 │   └── area/                  # Genus Area Reports
 └── docs/                      # Block diagrams and Layout views
 
-How to Run
+## How to Run
 Functional Simulation
 The design can be simulated using any standard Verilog simulator (Vivado, Questa, Icarus).
 
@@ -95,3 +95,4 @@ Authors
 Mehmet Baştürk
 
 Yusuf Berat Bölükbaş
+
