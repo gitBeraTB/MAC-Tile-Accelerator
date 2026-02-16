@@ -75,3 +75,23 @@ The following data represents post-synthesis and implementation analysis for the
 │   ├── power/                 # Genus Power Reports
 │   └── area/                  # Genus Area Reports
 └── docs/                      # Block diagrams and Layout views
+
+How to Run
+Functional Simulation
+The design can be simulated using any standard Verilog simulator (Vivado, Questa, Icarus).
+
+Add mac_tile.v and tb_mac_tile.sv to the project.
+
+Run behavioral simulation.
+
+ASIC Flow
+To reproduce the synthesis and layout results, access to the Cadence toolchain and the specific PDK (Process Design Kit) is required.
+
+Synthesis: Run genus -f scripts/genus_synth.tcl
+
+Implementation: Run innovus -files scripts/innovus_impl.tcl
+
+Authors
+Mehmet Baştürk
+
+Yusuf Berat Bölükbaş
